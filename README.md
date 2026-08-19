@@ -211,7 +211,7 @@ vite.config.js      React build and local API proxy configuration
 
 ### Interactive graph explorer
 
-![Interactive graph explorer](<img width="1920" height="1080" alt="Screenshot 2026-08-19 230943" src="https://github.com/user-attachments/assets/4e5b7d49-163f-44c7-b50a-9a7391e525f3" />
+(<img width="1920" height="1080" alt="Screenshot 2026-08-19 230943" src="https://github.com/user-attachments/assets/4e5b7d49-163f-44c7-b50a-9a7391e525f3" />
 )
 
 ## Submission checklist
