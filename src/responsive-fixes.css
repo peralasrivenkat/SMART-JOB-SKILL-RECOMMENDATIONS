@@ -1,0 +1,48 @@
+.page-header > div {
+  min-width: 0;
+}
+
+@media (min-width: 761px) and (max-width: 1350px) {
+  .content {
+    padding: 0 28px 30px;
+  }
+
+  .page-header h1 {
+    font-size: clamp(35px, 4.6vw, 56px);
+    letter-spacing: -3px;
+    max-width: 720px;
+  }
+
+  .dashboard-grid,
+  .jobs-layout,
+  .skills-layout,
+  .profile-layout {
+    grid-template-columns: 1fr;
+  }
+
+  .inspector {
+    position:relative;
+    top: auto;
+    max-height: none;
+  }
+
+  .skill-detail {
+    min-height: 0;
+  }
+
+  .profile-card {
+    display: grid;
+    grid-template-columns: auto 1fr;
+    gap: 0 15px;
+  }
+
+  .profile-card > .mono {
+    align-self: end;
+  }
+
+  .profile-card > h2,
+  .profile-card > p:not(.mono),
+  .profile-card > .target-card {
+    grid-column: 1 / -1;
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "name": "skillbridge-cognodb",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "concurrently \"vite\" \"node --watch server.mjs\"",
+    "dev:client": "vite",
+    "dev:server": "node --watch server.mjs",
+    "build": "vite build",
+    "start": "node server.mjs",
+    "seed": "node scripts/seed.mjs",
+    "check": "node --check server.mjs && node --check scripts/seed.mjs && node --check src/api/config.mjs && node --check src/api/queries.mjs && node --check src/api/services/graph-service.mjs && node --check src/api/controllers/graph-controller.mjs && node --check src/api/routes.mjs && vite build"
+  },
+  "dependencies": {
+    "@vitejs/plugin-react": "^5.0.2",
+    "concurrently": "^9.2.1",
+    "dotenv": "^16.6.1",
+    "express": "^5.1.0",
+    "neo4j-driver": "^5.28.1",
+    "react": "^19.1.1",
+    "react-dom": "^19.1.1",
+    "vite": "^7.1.3"
+  }
+}

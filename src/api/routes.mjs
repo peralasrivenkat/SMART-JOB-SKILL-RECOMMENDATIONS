@@ -1,0 +1,20 @@
+import { Router } from 'express';
+import { graphController } from './controllers/graph-controller.mjs';
+
+const router = Router();
+router.get('/health', graphController.health);
+router.get('/overview', graphController.overview);
+router.get('/users', graphController.listUsers);
+router.post('/users', graphController.createUser);
+router.get('/users/:userId', graphController.profile);
+router.post('/users/:userId/skills', graphController.saveSkill);
+router.get('/recommendations', graphController.recommendations);
+router.get('/jobs/:jobId', graphController.job);
+router.get('/companies/:companyId', graphController.company);
+router.get('/skills', graphController.skills);
+router.get('/skills/:skillId', graphController.skill);
+router.get('/learning-path', graphController.learningPath);
+router.get('/graph/context', graphController.graphContext);
+router.get('/graph', graphController.graph);
+router.get('/model', graphController.model);
+export default router;

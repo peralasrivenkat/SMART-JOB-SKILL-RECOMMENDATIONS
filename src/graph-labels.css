@@ -1,0 +1,18 @@
+/* Node labels need stronger contrast than relationship labels on coloured SVG nodes. */
+.force-graph .force-node > text {
+  fill: #f8fbff;
+  paint-order: stroke;
+  stroke: #122038;
+  stroke-width: 1.6px;
+  stroke-linejoin: round;
+}
+
+.force-graph .force-node > text:first-of-type {
+  fill: #ffffff;
+  font-weight: 700;
+}
+
+.force-graph .force-node > text:last-of-type {
+  fill: #f1f7ff;
+  font-weight: 600;
+}

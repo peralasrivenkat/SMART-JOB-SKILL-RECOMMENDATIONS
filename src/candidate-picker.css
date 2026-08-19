@@ -1,0 +1,23 @@
+.candidate-picker {
+  display: block;
+  margin: 0 0 9px;
+}
+
+.candidate-picker > span {
+  display: block;
+  color: #6f83a3;
+  font: 8px var(--mono);
+  letter-spacing: 0.65px;
+  margin: 0 0 5px 2px;
+}
+
+.candidate-picker select {
+  width: 100%;
+  background: #0e1a2d;
+  border: 1px solid #2c4160;
+  border-radius: 7px;
+  color: #dce9fb;
+  padding: 8px;
+  font-size: 9px;
+  outline-color: #5f92ee;
+}

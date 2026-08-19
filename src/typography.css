@@ -1,0 +1,99 @@
+/* Keep the display headings expressive, but make supporting text comfortable at desktop scale. */
+.sidebar-kicker,
+.db-status,
+.candidate-picker > span,
+.mono,
+.graph-caption,
+.label,
+.roadmap > .mono,
+.catalogue-count,
+.select-role,
+.query-card code,
+.force-tooltip span,
+.force-tooltip small {
+  font-size: 10px;
+}
+
+.sidebar nav button {
+  font-size: 14px;
+}
+
+.candidate-picker select,
+.mini-profile b,
+.primary,
+.plain-link,
+.featured-list b,
+.job-company b,
+.inspector-company button,
+.detail-grid b,
+.route b,
+.skill-grid b,
+.tiny-job,
+.company-role b {
+  font-size: 12px;
+}
+
+.mini-profile small,
+.featured-list small,
+.job-company small,
+.metadata span,
+.detail-grid span,
+.roadmap > small,
+.skill-grid small,
+.skill-grid em,
+.tiny-job span,
+.company-role span,
+.add-skill small,
+.force-tooltip p,
+.graph-hint {
+  font-size: 10px;
+}
+
+.hero-person b,
+.hero-person small,
+.top-match small,
+.stat small,
+.tag,
+.text-button,
+.job-card > p,
+.inspector-copy,
+.gap-banner > div > p:not(.mono),
+.gap-steps span,
+.skill-detail > p:not(.mono),
+.company-modal > p:not(.mono),
+.company-facts span {
+  font-size: 12px;
+}
+
+.hero-person small,
+.top-match small,
+.stat small,
+.tag,
+.text-button,
+.company-facts span {
+  line-height: 1.35;
+}
+
+.search input,
+.add-skill select,
+.add-skill input,
+.select-role select {
+  font-size: 12px;
+}
+
+.match span {
+  font-size: 9px;
+}
+
+.match.compact span {
+  font-size: 8px;
+}
+
+.force-graph > g > text,
+.force-node > text:last-of-type {
+  font-size: 8px;
+}
+
+.force-node > text:first-of-type {
+  font-size: 11px;
+}

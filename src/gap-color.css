@@ -1,0 +1,17 @@
+/* A skill gap has one consistent semantic colour across cards and graph nodes. */
+.label.coral {
+  color: var(--coral);
+}
+
+.tag.coral,
+.legend.gap {
+  background: #482934;
+  color: #ffb0a1;
+  border: 1px solid var(--coral);
+}
+
+.force-node.gap circle,
+.mini-graph .node.gap circle {
+  fill: var(--coral);
+  stroke: #ffb0a1;
+}
