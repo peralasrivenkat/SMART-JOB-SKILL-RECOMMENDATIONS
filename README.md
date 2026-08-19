@@ -201,18 +201,17 @@ vite.config.js      React build and local API proxy configuration
 
 ### Live recommendation dashboard
 
-![Live job recommendations](<img width="1920" height="1080" alt="Screenshot 2026-08-19 230922" src="https://github.com/user-attachments/assets/b8bda6da-a314-486b-999b-1af3f890ccfc" />
-)
+<img width="1920" height="1080" alt="Screenshot 2026-08-19 230922" src="https://github.com/user-attachments/assets/b8bda6da-a314-486b-999b-1af3f890ccfc" />
+
 
 ### Multi-hop learning route
 
-![Backend Developer learning route](<img width="1920" height="1080" alt="Screenshot 2026-08-19 230931" src="https://github.com/user-attachments/assets/b118ce54-a399-4518-b65e-69b7c4b14b38" />
-)
+<img width="1920" height="1080" alt="Screenshot 2026-08-19 230931" src="https://github.com/user-attachments/assets/b118ce54-a399-4518-b65e-69b7c4b14b38" />
 
 ### Interactive graph explorer
 
-(<img width="1920" height="1080" alt="Screenshot 2026-08-19 230943" src="https://github.com/user-attachments/assets/4e5b7d49-163f-44c7-b50a-9a7391e525f3" />
-)
+<img width="1920" height="1080" alt="Screenshot 2026-08-19 230943" src="https://github.com/user-attachments/assets/4e5b7d49-163f-44c7-b50a-9a7391e525f3" />
+
 
 ## Submission checklist
 
